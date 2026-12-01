@@ -87,7 +87,7 @@ export default function DiscountPopup({ isSubmitted, setIsSubmitted }: isSubmitP
           recaptchaRef.current?.reset()
 
           const whatsappNumber = "9657119798"
-          const message = `Hi, I want to enquire about Godrej Properties.%0AName: ${name}%0AEmail: ${email}%0APhone: ${phone}`
+          const message = `Hi, I want to enquire about Avinea Vyom Buildcon.%0AName: ${name}%0AEmail: ${email}%0APhone: ${phone}`
           window.open(`https://wa.me/${whatsappNumber}?text=${message}`, "_blank")
 
           return "success"
@@ -177,7 +177,7 @@ export default function DiscountPopup({ isSubmitted, setIsSubmitted }: isSubmitP
                         <ul className="list-disc pl-4 space-y-2 font-medium">
                           <li>Exclusive luxury offer valid for a limited time.</li>
                           <li>Personalized coupon code — valid for 7 days.</li>
-                          <li>Use or mention the code at the Godrej site office.</li>
+                          <li>Use or mention the code at the Avinea site office.</li>
                         </ul>
                       </motion.div>
                     )}
