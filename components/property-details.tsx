@@ -50,7 +50,7 @@ export default function PropertyDetails() {
     { 
       bhk: "3 BHK", 
       carpet: "1213 / 1375 sq.ft", 
-      price: "₹1.79 Cr / ₹2.07 Cr", 
+      price: "₹1.79 Cr / ₹1.91 Cr", 
       type: "2 Car Parks",
       soldOut: false,
       parking: "2 Car Parks"
@@ -58,7 +58,7 @@ export default function PropertyDetails() {
     { 
       bhk: "4 BHK", 
       carpet: "1780 sq.ft", 
-      price: "₹2.61 Cr", 
+      price: "₹2.62 Cr", 
       type: "2 Car Parks",
       soldOut: false,
       parking: "2 Car Parks"
