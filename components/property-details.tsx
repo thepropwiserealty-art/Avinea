@@ -4,13 +4,13 @@ import { Star, MapPin, Building2, Calendar, Home, Download, CreditCard, Percent,
 
 export default function PropertyDetails() {
   const projectData = {
-    name: "Avinea by Vyom Buildzone Hadapsar",
-    developer: "Vyom Buildzone",
+    name: "Avinea by Vyom Buildcon Hadapsar",
+    developer: "Vyom Buildcon",
     location: "Hadapsar, Pune",
     rating: 4.8,
     reviews: 156,
     bookingAmount: "2 Lacs",
-    priceStart: "₹1.29 Cr*",
+    priceStart: "₹1.36 Cr*",
     towers: "7 Towers",
     acres: "10.5 Acres"
   }
@@ -42,7 +42,7 @@ export default function PropertyDetails() {
     { 
       bhk: "2 BHK", 
       carpet: "946 / 960 sq.ft", 
-      price: "₹1.29 Cr / ₹1.36 Cr", 
+      price: "₹1.34 Cr / ₹1.36 Cr", 
       type: "Sold Out",
       soldOut: true,
       parking: "1 Car Park"
@@ -50,7 +50,7 @@ export default function PropertyDetails() {
     { 
       bhk: "3 BHK", 
       carpet: "1213 / 1375 sq.ft", 
-      price: "₹1.77 Cr / ₹2.02 Cr", 
+      price: "₹1.79 Cr / ₹2.07 Cr", 
       type: "2 Car Parks",
       soldOut: false,
       parking: "2 Car Parks"
@@ -58,7 +58,7 @@ export default function PropertyDetails() {
     { 
       bhk: "4 BHK", 
       carpet: "1780 sq.ft", 
-      price: "₹2.57 Cr", 
+      price: "₹2.61 Cr", 
       type: "2 Car Parks",
       soldOut: false,
       parking: "2 Car Parks"
@@ -74,10 +74,10 @@ export default function PropertyDetails() {
     { 
       bhk: "5.5 BHK (Couplet)", 
       carpet: "2470 sq.ft", 
-      price: "₹3.66 Cr", 
+      price: "₹3.74 Cr", 
       type: "Couplet",
       soldOut: false,
-      parking: "2 Car Parks"
+      parking: "4 Car Parks"
     }
   ]
 
@@ -150,7 +150,7 @@ export default function PropertyDetails() {
   }
 
   const whatsappLink = "https://wa.me/" + whatsappNumber + "?text=" + 
-    encodeURIComponent(`Hi, interested in Avinea by Vyom Buildzone Hadapsar. Please share brochure, floor plans & current offers for ${projectData.location}`);
+    encodeURIComponent(`Hi, interested in Avinea by Vyom Buildcon Hadapsar. Please share brochure, floor plans & current offers for ${projectData.location}`);
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-emerald-50/30">
