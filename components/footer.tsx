@@ -192,7 +192,7 @@ export default function Footer() {
         <div className={`border-t border-white/20 pt-12 ${entranceClasses}`}>
           <div className="max-w-4xl mx-auto text-center">
             <p className="text-xs md:text-sm leading-relaxed text-primary-foreground/75 mb-6">
-              <strong>This project is RERA registered.</strong> | Authorized Channel Partner | The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services. This site is managed by a RERA authorized real estate agent. Avinea by Vyom Buildzone
+              <strong>This project is RERA registered.</strong> | The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services. Avinea by Vyom Buildcon
               Channel Partner RERA Number: <strong>A52100000378</strong> | 
               Project RERA Number: <strong>P52100079047</strong> <strong>PR1261012501542</strong>
             </p>
