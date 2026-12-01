@@ -15,17 +15,17 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://avinea-hadpsar.com'), 
   
   title: {
-    default: 'Avinea by Vyom Buildzone Hadapsar | Luxury 2, 3, 4, 4.5 & 5.5 BHK Apartments',
-    template: '%s | Avinea by Vyom Buildzone Pune',
+    default: 'Avinea by Vyom Buildcon Hadapsar | Luxury 2, 3, 4, 4.5 & 5.5 BHK Apartments',
+    template: '%s | Avinea by Vyom Buildcon Pune',
   },
-  description: 'Experience ultra-luxury at Avinea by Vyom Buildzone. G+32 storeys in Hadapsar, Pune with 55+ amenities.',
-  keywords: ['avinea hadapsar', 'avinea by vyom buildzone', 'vyom buildzone', 'pune apartments', 'luxury apartments hadapsar'],
+  description: 'Experience ultra-luxury at Avinea by Vyom Buildcon. G+32 storeys in Hadapsar, Pune with 55+ amenities.',
+  keywords: ['avinea hadapsar', 'avinea by vyom buildcon', 'vyom buildcon', 'pune apartments', 'luxury apartments hadapsar'],
   
   openGraph: {
-    title: 'Avinea by Vyom Buildzone | Ultra-Luxury Living in Hadapsar',
+    title: 'Avinea by Vyom Buildcon | Ultra-Luxury Living in Hadapsar',
     description: '7 Tectonic Towers with 115m glass elevation.',
     url: 'https://avinea-hadpsar.com/',
-    siteName: 'Avinea by Vyom Buildzone',
+    siteName: 'Avinea by Vyom Buildcon',
     images: [{ url: '/images/logo.png' }], // Now resolves correctly
     locale: 'en_IN',
     type: 'website',
