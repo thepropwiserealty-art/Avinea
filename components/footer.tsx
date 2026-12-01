@@ -37,27 +37,27 @@ export default function Footer() {
     {
       id: "config",
       question: "What is the configuration and carpet area of the apartments?",
-      answer: "Avinea by Vyom Buildzone offers a variety of configurations ranging from 2 BHK, 3 BHK, 4 BHK, 4.5 BHK (Couplet) and 5.5 BHK (Couplet). The carpet areas range from 946 sq. ft. to 2,470 sq. ft., catering to diverse needs for different family sizes."
+      answer: "Avinea by Vyom Buildcon offers a variety of configurations ranging from 3 BHK, 4 BHK, 4.5 BHK (Couplet) and 6.5 BHK (Couplet). The carpet areas range from 946 sq. ft. to 2,470 sq. ft., catering to diverse needs for different family sizes."
     },
     {
       id: "amenities",
-      question: "What are the key amenities offered at Avinea by Vyom Buildzone?",
-      answer: "Avinea by Vyom Buildzone features over 55+ luxurious amenities, including wellness and fitness zones (gym, yoga hall, swimming pools), children's play areas, adventure parks, music room, multiple dining options like grill & dine café and BBQ court, sports facilities including badminton courts, cricket pitch, multi-purpose courts, and eco-friendly features like rainwater harvesting, sewage treatment, and renewable energy systems."
+      question: "What are the key amenities offered at Avinea by Vyom Buildcon?",
+      answer: "Avinea by Vyom Buildcon features over 55+ luxurious amenities, including wellness and fitness zones (gym, yoga hall, swimming pools), children's play areas, adventure parks, music room, multiple dining options like grill & dine café and BBQ court, sports facilities including badminton courts, cricket pitch, multi-purpose courts, and eco-friendly features like rainwater harvesting, sewage treatment, and renewable energy systems."
     },
     {
       id: "possession",
-      question: "What is the possession date for the Avinea by Vyom Buildzone project?",
-      answer: "The target possession for Avinea by Vyom Buildzone is in 3 years (Dec 2028 onwards)."
+      question: "What is the possession date for the Avinea by Vyom Buildcon project?",
+      answer: "The target possession for Avinea by Vyom Buildcon is in 3 years (Dec 2028 onwards)."
     },
     {
       id: "unique",
-      question: "What makes Avinea by Vyom Buildzone unique in terms of construction and design?",
-      answer: "Avinea by Vyom Buildzone employs Mi-van construction technology, which ensures sustainable, eco-friendly homes. The apartments are designed with 3-side open flats for better ventilation and natural light. The project also boasts 115-meter tall towers with full glass elevations."
+      question: "What makes Avinea by Vyom Buildcon unique in terms of construction and design?",
+      answer: "Avinea by Vyom Buildcon employs Mi-van construction technology, which ensures sustainable, eco-friendly homes. The apartments are designed with 3-side open flats for better ventilation and natural light. The project also boasts 115-meter tall towers with full glass elevations."
     },
     {
       id: "rera",
-      question: "Is Avinea by Vyom Buildzone RERA registered?",
-      answer: "Yes, Avinea by Vyom Buildzone is RERA registered under RERA No. P52100079047 and PR1261012501542. It adheres to all regulatory requirements and offers legal assurance to the buyers."
+      question: "Is Avinea by Vyom Buildcon RERA registered?",
+      answer: "Yes, Avinea by Vyom Buildcon is RERA registered under RERA No. P52100079047 and PR1261012501542. It adheres to all regulatory requirements and offers legal assurance to the buyers."
     }
   ]
 
@@ -83,7 +83,7 @@ export default function Footer() {
             <div className="space-y-4 text-primary-foreground/90">
               <div className="flex items-start space-x-3 p-3 bg-white/5 rounded-xl">
                 <MapPin className="w-5 h-5 mt-0.5 flex-shrink-0 text-white/80" />
-                <span className="text-sm leading-relaxed">Avinea by Vyom Buildzone</span>
+                <span className="text-sm leading-relaxed">Avinea by Vyom Buildcon</span>
               </div>
               <div className="flex items-start space-x-3 p-3 bg-white/5 rounded-xl">
                 <Phone className="w-5 h-5 mt-0.5 flex-shrink-0 text-white/80" />
@@ -114,7 +114,7 @@ export default function Footer() {
               <span className="font-semibold text-lg">Frequently Asked Questions</span>
             </div>
             <p className="text-primary-foreground/70 text-lg leading-relaxed">
-              Find answers to the most common questions about Avinea by Vyom Buildzone project
+              Find answers to the most common questions about Avinea by Vyom Buildcon project
             </p>
           </div>
 
